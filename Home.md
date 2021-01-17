@@ -1,1 +1,5 @@
-Welcome to the CIStudies wiki!
+# Types
+
+  - [TestingDocFile](./TestingDocFile)
+  - [TestingDocFile.AlignmentOptions](./TestingDocFile_AlignmentOptions):
+    My own alignment options.
